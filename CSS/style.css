@@ -177,14 +177,19 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-around;
-    background-image: url(../images/banner-bg.jpg);
+    background: linear-gradient(135deg, rgba(255, 235, 238, 0.8) 0%, rgba(200, 230, 201, 0.8) 100%);
     padding: 60px 10%;
     margin-bottom: 40px;
+    box-shadow: 0 .5rem 1rem rgb(148, 148, 148);
+    margin-top: 30px;
+    border-radius: 30px;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    box-shadow: 0 .5rem 1rem rgb(148, 148, 148);
-    margin-top: 30px;
+}
+
+body.dark-mode .hero {
+    background: linear-gradient(135deg, rgba(40, 15, 20, 0.9) 0%, rgba(15, 30, 20, 0.9) 100%);
 }
 
 .hero-text h1 {
@@ -234,9 +239,12 @@ body {
     position: relative;
     overflow: hidden;
     user-select: none;
-    color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
     animation: shopPulse 2s ease-in-out infinite;
     font-family: "Koulen", sans-serif;
+    background: #3ad540;
+    background: linear-gradient(0deg, rgba(34, 195, 37, 1) 0%, rgba(253, 187, 45, 1) 100%);
 }
 
 .ProductsShop:hover {
@@ -937,11 +945,16 @@ body {
 .products {
     padding: 80px 10%;
     font-family: 'Poppins', sans-serif;
-    background-image: url(../images/bg40.jpg);
+    background: linear-gradient(135deg, rgba(255, 235, 238, 0.8) 0%, rgba(200, 230, 201, 0.8) 100%);
+    min-height: 100vh;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 
+}
+
+body.dark-mode .products {
+    background: linear-gradient(135deg, rgba(40, 15, 20, 0.9) 0%, rgba(15, 30, 20, 0.9) 100%);
 }
 
 .heading {
@@ -1017,6 +1030,29 @@ body {
     transition: 0.3s;
 }
 
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 36px;
+    background: var(--lime);
+    color: var(--deep-green);
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    position: relative;
+    overflow: hidden;
+    user-select: none;
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    animation: shopPulse 2s ease-in-out infinite;
+    font-family: "Koulen", sans-serif;
+    background: #3ad540;
+    background: linear-gradient(0deg, rgba(34, 195, 37, 1) 0%, rgba(253, 187, 45, 1) 100%);
+}
+
 .products .heading .cta-button:hover {
     background: #73f060;
     transform: translateY(-3px);
@@ -1028,6 +1064,7 @@ body {
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 30px;
     margin-top: 50px;
+
 }
 
 /* ===== Product Box ===== */
@@ -1360,10 +1397,14 @@ body {
 /* ================================Card_payment========================= */
 .bodycard-payment {
     padding: 10px 10%;
-    background-image: url(../images/bg40.jpg);
+    background: linear-gradient(135deg, rgba(255, 235, 238, 0.8) 0%, rgba(200, 230, 201, 0.8) 100%);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+}
+
+body.dark-mode .bodycard-payment {
+    background: linear-gradient(135deg, rgba(40, 15, 20, 0.9) 0%, rgba(15, 30, 20, 0.9) 100%);
 }
 
 .checkout-wrapper {
@@ -1371,7 +1412,7 @@ body {
     flex-wrap: wrap;
     gap: 50px;
     padding: 20px;
-    background-image: url(../images/bgo1.jpg);
+    background-color: #ece6e6;
     backdrop-filter: blur(25px);
     border-radius: 30px;
     /* border: 1px solid rgba(255, 255, 255, 0.1); */
@@ -1386,6 +1427,10 @@ body {
     transform: translateY(20px);
     animation: fadeUp 1s ease forwards;
     margin-top: 100px;
+}
+
+body.dark-mode .checkout-wrapper {
+    background: linear-gradient(135deg, rgba(40, 15, 20, 0.9) 0%, rgba(15, 30, 20, 0.9) 100%);
 }
 
 @keyframes fadeUp {
@@ -1615,6 +1660,10 @@ body {
     margin-top: 80px;
 }
 
+body.dark-mode .about-hero {
+    background: linear-gradient(135deg, rgba(40, 15, 20, 0.9) 0%, rgba(15, 30, 20, 0.9) 100%);
+}
+
 .about-hero h1 {
     font-family: "Koulen", sans-serif;
     font-size: 3rem;
@@ -1622,6 +1671,7 @@ body {
     text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
     animation: fadeInDown 1s ease;
 }
+
 
 .about-hero p {
     font-size: 1.2rem;
@@ -1635,6 +1685,10 @@ body {
 .about-section {
     padding: 80px 10%;
     background: white;
+}
+
+body.dark-mode .about-section {
+    background: linear-gradient(135deg, rgba(40, 15, 20, 0.9) 0%, rgba(15, 30, 20, 0.9) 100%);
 }
 
 .about-grid {
@@ -1675,11 +1729,15 @@ body {
 
 .about-content p {
     font-size: 1.05rem;
-    color: #555;
+    color: #000000;
     line-height: 1.8;
     margin-bottom: 20px;
     animation: fadeInRight 1s ease 0.2s backwards;
     font-family: "Koulen", sans-serif;
+}
+
+body.dark-mode .about-content p {
+    color: #ffffff;
 }
 
 .about-content strong {
@@ -1697,6 +1755,10 @@ body {
     gap: 30px;
     padding: 80px 10%;
     background: #f8f9fa;
+}
+
+body.dark-mode .about-features {
+    background: linear-gradient(135deg, rgba(40, 15, 20, 0.9) 0%, rgba(15, 30, 20, 0.9) 100%);
 }
 
 .feature-card {
@@ -1761,6 +1823,10 @@ body {
     background: linear-gradient(135deg, #28a745, #20c997);
     color: white;
     text-align: center;
+}
+
+body.dark-mode .stats-section {
+    background: linear-gradient(135deg, rgba(40, 15, 20, 0.9) 0%, rgba(15, 30, 20, 0.9) 100%);
 }
 
 .stats-grid {
@@ -1889,6 +1955,10 @@ body {
     background: linear-gradient(135deg, #f27a2c, #e0641f);
     text-align: center;
     color: white;
+}
+
+body.dark-mode .cta-section {
+    background: linear-gradient(135deg, rgba(40, 15, 20, 0.9) 0%, rgba(15, 30, 20, 0.9) 100%);
 }
 
 .cta-section h2 {
@@ -2585,5 +2655,36 @@ body {
     to {
         transform: translate(-50%, -50%) scale(15);
         opacity: 0;
+    }
+}
+.containerrr{
+    position: relative;
+    width: 200px;
+    height: 260px;
+    margin: 250px auto;
+    transform-style: preserve-3d;
+    animation: spinRing 8s linear infinite;
+}
+.carddd{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+.rl1{
+    background: url('../images/photo_2026-03-11_21-34-07.jpg')center/cover;
+    transform: translateZ(120px);
+}
+.rl2{
+    background: url('../images/1778820786_photo_2026-03-11_21-30-15.jpg')center/cover;
+    transform: rotateY(180deg) translateZ(120px);
+}
+@keyframes spinRing {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(360deg);
     }
 }

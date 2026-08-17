@@ -1,4 +1,37 @@
+// Cart functionality
+window.cartItems = JSON.parse(localStorage.getItem('fruitCart')) || [];
+
+window.updateCartCount = function() {
+    const cartCountEl = document.getElementById('cart-count');
+    if (cartCountEl) {
+        let totalItems = window.cartItems.reduce((sum, item) => sum + item.quantity, 0);
+        cartCountEl.innerText = totalItems;
+        if (totalItems > 0) {
+            cartCountEl.style.display = 'block';
+        } else {
+            cartCountEl.style.display = 'none';
+        }
+    }
+};
+
+window.addToCart = function(name, price, image) {
+    let existingItem = window.cartItems.find(item => item.name === name);
+    if (existingItem) {
+        existingItem.quantity += 1;
+    } else {
+        window.cartItems.push({ name, price, image, quantity: 1 });
+    }
+    localStorage.setItem('fruitCart', JSON.stringify(window.cartItems));
+    window.updateCartCount();
+    
+    // Create a temporary "fly-to-cart" effect or just a nice alert
+    alert('បានបន្ថែម ' + name + ' ចូលកន្ត្រកដោយជោគជ័យ!');
+};
+
 document.addEventListener('DOMContentLoaded', () => {
+    // Initialize cart count
+    window.updateCartCount();
+
     const card = document.getElementById('card-wrapper');
     const inputNum = document.getElementById('input-number');
     const inputName = document.getElementById('input-name');

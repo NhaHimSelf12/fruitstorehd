@@ -83,9 +83,8 @@
 
         <div class="faq-section">
             <h2><i class="fas fa-money-bill-wave"></i> សំណួរទាក់ទងនឹងការទូទាត់</h2>
-
             <div class="faq-item" ng-class="{active: activeIndex === 6}">
-                <div class="faq-question" ng-click="toggleFaq(6)">
+                <div class="faq-question" ng-click="toggleQwes(6)">
                     <h3>តើខ្ញុំអាចទូទាត់ប្រាក់តាមវិធីណាខ្លះ?</h3>
                     <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
                 </div>
@@ -96,7 +95,7 @@
             </div>
 
             <div class="faq-item" ng-class="{active: activeIndex === 7}">
-                <div class="faq-question" ng-click="toggleFaq(7)">
+                <div class="faq-question" ng-click="toggleQwes(7)">
                     <h3>តើការទូទាត់មានសុវត្ថិភាពទេ?</h3>
                     <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
                 </div>
@@ -111,7 +110,7 @@
             <h2><i class="fas fa-box"></i> សំណួរទាក់ទងនឹងផលិតផល</h2>
 
             <div class="faq-item" ng-class="{active: activeIndex === 8}">
-                <div class="faq-question" ng-click="toggleFaq(8)">
+                <div class="faq-question" ng-click="toggleQwes(8)">
                     <h3>តើផ្លែឈើមានភាពស្រស់ប៉ុណ្ណា?</h3>
                     <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
                 </div>
@@ -122,7 +121,7 @@
             </div>
 
             <div class="faq-item" ng-class="{active: activeIndex === 9}">
-                <div class="faq-question" ng-click="toggleFaq(9)">
+                <div class="faq-question" ng-click="toggleQwes(9)">
                     <h3>តើផ្លែឈើមានប្រភពមកពីណា?</h3>
                     <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
                 </div>
@@ -133,7 +132,7 @@
             </div>
 
             <div class="faq-item" ng-class="{active: activeIndex === 10}">
-                <div class="faq-question" ng-click="toggleFaq(10)">
+                <div class="faq-question" ng-click="toggleQwes(10)">
                     <h3>តើខ្ញុំអាចសង្គ្រោះផលិតផលបានទេ ប្រសិនបើវាមិនស្រស់?</h3>
                     <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
                 </div>
@@ -148,7 +147,7 @@
             <h2><i class="fas fa-headset"></i> សំណួរទាក់ទងនឹងសេវាកម្ម</h2>
 
             <div class="faq-item" ng-class="{active: activeIndex === 11}">
-                <div class="faq-question" ng-click="toggleFaq(11)">
+                <div class="faq-question" ng-click="toggleQwes(11)">
                     <h3>តើខ្ញុំអាចទាក់ទងសេវាកម្មអតិថិជនបានដោយរបៀបណា?</h3>
                     <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
                 </div>
@@ -159,7 +158,7 @@
                 </div>
             </div>
             <div class="faq-item" ng-class="{active: activeIndex === 12}">
-                <div class="faq-question" ng-click="toggleFaq(12)">
+                <div class="faq-question" ng-click="toggleQwes(12)">
                     <h3>តើមានកម្មវិធីស្មោះត្រង់ទេ?</h3>
                     <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
                 </div>
